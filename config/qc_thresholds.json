@@ -1,0 +1,20 @@
+{
+  "slice_thickness": {
+    "ok_max": 2.5,
+    "warn_max": 3.0
+  },
+  "noise": {
+    "low_max": 20.0,
+    "moderate_max": 40.0
+  },
+  "contrast": {
+    "good_min_delta": 80.0,
+    "borderline_min_delta": 50.0
+  },
+  "vascular_visibility": {
+    "ratio_lo": 0.005,
+    "ratio_hi": 0.030,
+    "edge_lo": 8.0,
+    "edge_hi": 25.0
+  }
+}
